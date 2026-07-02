@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Zara Akhtar 👋
 
-<!--
-**zara-akhtar/zara-akhtar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an incoming Master of Medical Biotechnology student at the University of Windsor with a background in biotechnology and clinical research. I'm currently expanding my skills in biostatistics, R programming, and machine learning for biomedical research.
 
-Here are some ideas to get you started:
+## 🔬 Areas of Interest
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Clinical Research
+* Biostatistics
+* Personalized Medicine
+* Molecular Diagnostics
+* Drug Development
+* Bioinformatics
+* Machine Learning in Healthcare
+
+## 📂 Current Projects
+
+* Heart Disease Prediction in R
+* Statistical Analysis for Clinical Research
+* Machine Learning for Biomedical Data
+
+## 🛠️ Technical Skills
+
+* R Programming
+* Data Cleaning & Preprocessing
+* Exploratory Data Analysis (EDA)
+* Statistical Analysis
+* Logistic Regression
+* Data Visualization
+* Git & GitHub
+* Good Clinical Practice (GCP)
+
+## 🎯 Current Learning Goals
+
+* Advanced R Programming
+* Predictive Modeling
+* Machine Learning
+* Reproducible Research Workflows
+
+## 📫 Connect with Me
+
+* LinkedIn: *(Add your LinkedIn profile link)*
