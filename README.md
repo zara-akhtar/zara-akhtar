@@ -38,4 +38,5 @@ I'm an incoming Master of Medical Biotechnology student at the University of Win
 
 ## 📫 Connect with Me
 
-* LinkedIn: *(Add your LinkedIn profile link)*
+* LinkedIn: www.linkedin.com/in/zara-s-akhtar
+
